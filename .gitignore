@@ -1,0 +1,20 @@
+# Editor / OS junk
+*.swp
+*.swo
+*.swn
+*.swm
+*.swk
+*.swl
+*.swj
+.DS_Store
+
+# Docker local artifacts
+**/node_modules
+**/.env
+**/*.log
+
+# Build outputs
+*.war
+*.jar
+
+g-actions-image/

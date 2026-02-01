@@ -1,0 +1,36 @@
+version: "2.3"
+services:
+  tomcat1:
+    image: tomcat:9.0
+    ports:
+     - 8090:8080
+    volumes:
+     - volume3:/home
+    networks:
+     - network1
+
+  tomcat2:
+    image: tomcat:9.0
+    ports:
+     - 8091:8080
+    volumes:
+     - volume3:/home
+    networks:
+     - network1
+
+  tomcat3:
+    image: tomcat:9.0
+    ports:
+     - 8084:8080
+    volumes:
+     - volume3:/home
+    networks:
+     - network1
+
+volumes:
+  volume3:
+    external: true
+
+networks:
+  network1:
+    external: true 
